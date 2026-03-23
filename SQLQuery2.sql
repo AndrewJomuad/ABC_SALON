@@ -1,0 +1,5 @@
+SELECT TOP (1000) [QueNum]
+      ,[FullName]
+      ,[Email]
+      ,[ContactNumber]
+  FROM [MIDTERM_DB].[dbo].[INFO_DB]
